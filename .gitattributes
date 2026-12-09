@@ -1,0 +1,8 @@
+* text=auto
+*.ps1 text eol=crlf
+*.psc text eol=crlf
+*.esp binary
+*.pex binary
+*.wav binary
+game_data/esp/** text eol=crlf
+profile/skyrim_se/** -text

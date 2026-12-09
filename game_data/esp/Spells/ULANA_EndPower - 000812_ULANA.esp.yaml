@@ -1,0 +1,16 @@
+FormKey: 000812:ULANA.esp
+EditorID: ULANA_EndPower
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: End conversation'
+EquipmentType: 025BEE:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: 'End the conversation.'
+Flags:
+- ManualCostCalc
+Type: LesserPower
+CastType: FireAndForget
+Effects:
+- BaseEffect: 000802:ULANA.esp
+  Data: {}

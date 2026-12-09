@@ -1,0 +1,8 @@
+FormKey: 000894:ULANA.esp
+EditorID: ULANADialogueTopic
+Name:
+  TargetLanguage: English
+  Value: ULANA conversation
+Branch: 000893:ULANA.esp
+Quest: 000892:ULANA.esp
+SubtypeName: CUST

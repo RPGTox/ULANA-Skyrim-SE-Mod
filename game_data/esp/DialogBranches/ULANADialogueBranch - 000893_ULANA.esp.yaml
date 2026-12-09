@@ -1,0 +1,7 @@
+FormKey: 000893:ULANA.esp
+EditorID: ULANADialogueBranch
+Quest: 000892:ULANA.esp
+Category: Player
+Flags:
+- TopLevel
+StartingTopic: 000894:ULANA.esp

@@ -1,0 +1,12 @@
+{
+  "name": "ulana-skyrim-se",
+  "version-string": "1.0.0",
+  "dependencies": [
+    "directxmath",
+    "directxtk",
+    "fmt",
+    "rapidcsv",
+    "spdlog",
+    "xbyak"
+  ]
+}

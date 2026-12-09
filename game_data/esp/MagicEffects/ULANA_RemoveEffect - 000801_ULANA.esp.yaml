@@ -1,0 +1,26 @@
+FormKey: 000801:ULANA.esp
+EditorID: ULANA_RemoveEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ULANA_CommandEffect
+    Properties:
+    - MutagenObjectType: ScriptIntProperty
+      Name: CommandId
+      Data: 2
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: Remove from conversation'
+Flags:
+- NoDuration
+- NoMagnitude
+- NoArea
+- HideInUI
+- Painless
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+Description:
+  TargetLanguage: English
+  Value: 'Remove the target from the current conversation. If the target is the last participant, ends the conversation.'

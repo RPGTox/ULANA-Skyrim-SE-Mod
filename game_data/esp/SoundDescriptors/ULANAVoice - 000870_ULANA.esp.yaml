@@ -1,0 +1,11 @@
+FormKey: 000870:ULANA.esp
+EditorID: ULANAVoice
+Type: Standard
+Category: 0876BB:Skyrim.esm
+SoundFiles:
+- Data\Sound\ULANA\voice.wav
+OutputModel: 0B5184:Skyrim.esm
+Priority: 128
+StaticAttenuation: 0
+LoopAndRumble:
+  Loop: None

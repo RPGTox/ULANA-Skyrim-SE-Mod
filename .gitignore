@@ -1,0 +1,10 @@
+# Third-party mods kept locally for compatibility work: never in git
+/Compatibility/
+# build output
+/build/
+/dist/
+/vcpkg_installed/
+*.user
+.vs/
+# this machine's build paths (tools/build.local.example.ps1)
+/tools/build.local.ps1

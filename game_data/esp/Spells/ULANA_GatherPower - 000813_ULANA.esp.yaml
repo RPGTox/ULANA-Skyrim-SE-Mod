@@ -1,0 +1,16 @@
+FormKey: 000813:ULANA.esp
+EditorID: ULANA_GatherPower
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: Add Followers to Conversation'
+EquipmentType: 025BEE:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: 'Start a conversation with every follower close by, or bring them into the current one.'
+Flags:
+- ManualCostCalc
+Type: LesserPower
+CastType: FireAndForget
+Effects:
+- BaseEffect: 000803:ULANA.esp
+  Data: {}

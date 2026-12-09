@@ -1,0 +1,15 @@
+FormKey: 000821:ULANA.esp
+EditorID: ULANA_RemoveSpell
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: Remove from conversation'
+EquipmentType: 013F44:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: 'Remove the target from the current conversation. If the target is the last participant, ends the conversation.'
+Flags:
+- ManualCostCalc
+CastType: FireAndForget
+Effects:
+- BaseEffect: 000801:ULANA.esp
+  Data: {}

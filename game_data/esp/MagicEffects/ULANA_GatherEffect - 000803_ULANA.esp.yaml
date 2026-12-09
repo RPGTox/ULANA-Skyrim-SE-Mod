@@ -1,0 +1,26 @@
+FormKey: 000803:ULANA.esp
+EditorID: ULANA_GatherEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ULANA_CommandEffect
+    Properties:
+    - MutagenObjectType: ScriptIntProperty
+      Name: CommandId
+      Data: 4
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: Add Followers to Conversation'
+Flags:
+- NoDuration
+- NoMagnitude
+- NoArea
+- HideInUI
+- Painless
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+Description:
+  TargetLanguage: English
+  Value: 'Start a conversation with every follower close by, or bring them into the current one.'

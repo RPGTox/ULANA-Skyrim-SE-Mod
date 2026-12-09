@@ -1,0 +1,86 @@
+FormKey: 000880:ULANA.esp
+EditorID: ULANAHold
+Flags:
+- StartGameEnabled
+Priority: 100
+NextAliasID: 10
+Aliases:
+- Name: Participant0
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 1
+  Name: Participant1
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 2
+  Name: Participant2
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 3
+  Name: Participant3
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 4
+  Name: Participant4
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 5
+  Name: Participant5
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 6
+  Name: Participant6
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 7
+  Name: Participant7
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 8
+  Name: Participant8
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null
+- ID: 9
+  Name: Participant9
+  Flags:
+  - Optional
+  PackageData:
+  - 000881:ULANA.esp
+  - 000882:ULANA.esp
+  VoiceTypes: Null

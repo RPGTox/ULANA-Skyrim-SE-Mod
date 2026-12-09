@@ -1,0 +1,26 @@
+FormKey: 000802:ULANA.esp
+EditorID: ULANA_EndEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ULANA_CommandEffect
+    Properties:
+    - MutagenObjectType: ScriptIntProperty
+      Name: CommandId
+      Data: 3
+Name:
+  TargetLanguage: English
+  Value: 'ULANA: End conversation'
+Flags:
+- NoDuration
+- NoMagnitude
+- NoArea
+- HideInUI
+- Painless
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+Description:
+  TargetLanguage: English
+  Value: 'End the conversation.'

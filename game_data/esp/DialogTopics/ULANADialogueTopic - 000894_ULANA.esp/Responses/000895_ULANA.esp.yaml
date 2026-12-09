@@ -1,0 +1,41 @@
+FormKey: 000895:ULANA.esp
+VirtualMachineAdapter:
+  Scripts:
+  - Name: ULANA_DialogueInfo
+  ScriptFragments:
+    MutagenObjectType: ScriptFragments
+    FileName: ULANA_DialogueInfo
+    OnEnd:
+      ExtraBindDataVersion: 1
+      ScriptName: ULANA_DialogueInfo
+      FragmentName: Fragment_0
+Flags:
+  Flags:
+  - Goodbye
+PreviousDialog: Null
+FavorLevel: None
+Responses:
+- EmotionValue: 50
+  ResponseNumber: 1
+  Unknown2: 0x000000
+  Unknown3: 0x000000
+  Text:
+    TargetLanguage: English
+    Value: Very well.
+  ScriptNotes: ''
+  Edits: ''
+Conditions:
+- MutagenObjectType: ConditionFloat
+  Data:
+    MutagenObjectType: GetGlobalValueConditionData
+    Global: 000890:ULANA.esp
+  ComparisonValue: 1
+- MutagenObjectType: ConditionFloat
+  CompareOperator: NotEqualTo
+  Data:
+    MutagenObjectType: GetInFactionConditionData
+    Faction: 000891:ULANA.esp
+  ComparisonValue: 1
+Prompt:
+  TargetLanguage: English
+  Value: Let's talk. (Add to ULANA conversation)
