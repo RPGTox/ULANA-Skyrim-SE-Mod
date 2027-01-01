@@ -78,6 +78,7 @@ namespace game
 
 		const core::GameClock& _clock;
 		std::unordered_map<std::string, RE::ActorHandle> _known;  // address -> actor
+		std::string _playerName;  // the player's name _known was filled under (Find)
 		bool _blocked = false;
 		bool _frozen = false;  // one of the UI's game pauses is ULANA's
 		bool MenuPaused();     // a menu pauses the game (not ULANA's own pause)

@@ -136,13 +136,15 @@ namespace features
 		Link().On("player_line", [this](const json& d, const link::Envelope&) {
 			const auto l = core::msg::ParsePlayerLine(d);
 			if (!l) return;
+			// Always the player character's name now, never looked up: an NPC may have had that name before a switch.
+			const std::string speaker = Game().NameOf(Game().Host());
 			if (l->has_line_id && !l->audio.empty()) {
 				// Voiced: the player character says it (Speech); shown with its voice.
-				Keep({ l->line_id, l->speaker, DisplayName(l->speaker), true, { l->text }, { l->duration_s } });
+				Keep({ l->line_id, l->speaker, speaker, true, { l->text }, { l->duration_s } });
 				return;
 			}
 			_parts.clear();
-			Show(DisplayName(l->speaker), l->text, 1.5 + static_cast<double>(l->text.size()) / 15.0);
+			Show(speaker, l->text, 1.5 + static_cast<double>(l->text.size()) / 15.0);
 		});
 		Link().On("stop_speech", [this](const json&, const link::Envelope&) { Clear(); });
 		// The last lines are still said after the end: their texts stay for their subtitle.

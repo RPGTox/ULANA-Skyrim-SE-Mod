@@ -325,11 +325,18 @@ namespace game
 	ActorId SkyrimAdapter::Find(const std::string& a_who)
 	{
 		if (a_who.empty()) return kNoActor;
+		// The player first: a switching mod that trades names between bodies (Fus Ro Swap) gives the player the name
+		// an NPC was known by. The names cached before the switch may then belong to other bodies: dropped.
+		if (auto player = RE::PlayerCharacter::GetSingleton()) {
+			if (auto name = PlayerName(player); name != _playerName) {
+				_playerName = std::move(name);
+				_known.clear();
+			}
+			if (_playerName == a_who) return player->GetFormID();
+		}
 		if (auto it = _known.find(a_who); it != _known.end()) {
 			if (auto a = it->second.get().get()) return a->GetFormID();
 		}
-		auto player = RE::PlayerCharacter::GetSingleton();
-		if (player && PlayerName(player) == a_who) return player->GetFormID();
 		ActorId byName = kNoActor;
 		for (auto id : LoadedActors()) {
 			if (core::LocalFormId(id) == a_who) return id;
